@@ -1,0 +1,9 @@
+---
+description: Node e gerenciador de pacotes do FortalBooking
+alwaysApply: true
+---
+
+# FortalBooking — toolchain
+
+- Use **Node.js 22**: antes de instalar dependências ou rodar scripts, execute `nvm use 22` (há `.nvmrc` com `22`).
+- Use **pnpm** para instalar pacotes e rodar scripts (`pnpm install`, `pnpm dev`, `pnpm build`), não use npm ou yarn neste repositório.
